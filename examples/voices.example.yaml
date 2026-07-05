@@ -1,0 +1,23 @@
+# Character voice-casting sheet.
+#
+# Each character maps to exactly one of:
+#   speaker:    a BytePlus TTS2.0 speaker ID or cloned-voice ID
+#   audio_url:  a URL to a reference clip to clone the voice from
+#   audio_data: base64-encoded reference audio (same purpose as audio_url)
+#
+# Optional per-character tuning (all default to 0 / unchanged):
+#   speech_rate:   -50 (0.5x) .. 100 (2.0x)
+#   loudness_rate: -50 (0.5x) .. 100 (2.0x)
+#   pitch_rate:    -12 .. 12
+
+Narrator:
+  speaker: en_male_narrator
+
+Alice:
+  speaker: en_female_bright
+  pitch_rate: 2
+
+Bob:
+  audio_url: https://example.com/reference-clips/bob.wav
+  speech_rate: -5
+  pitch_rate: -3
